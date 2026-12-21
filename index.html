@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prime Numbers Multiplication Table</title>
+</head>
+<body>
+
+<main class="container">
+  <h1>Prime Tables</h1>
+  <p>Generates a specified number of prime numbers and 
+    automatically create a multiplication table displaying 
+    the results in a clear, easy-to-read format.</p>
+
+    <section class="input-section">
+            <label for="numberInput">
+                Choose the number of prime numbers for your multiplication table
+            </label>
+
+            <div class="input-controls">
+                <input
+                    type="number"
+                    id="numberInput"
+                    placeholder="Enter a number"
+                >
+
+                <!-- Button to generate table -->
+                <button id="Button">
+                    Generate Table
+                </button>
+            </div>
+
+            <!-- Displays error message for invalid input-->
+            <p id="errorMessage" role="alert"></p>
+        </section>
+
+        <section id="results" hidden>
+            <h2>Prime Numbers</h2>
+            <p id="primeNumbers"></p>
+
+            <h2>Multiplication Table</h2>
+
+            <div class="table-container">
+                <table id="multiplicationTable"></table>
+            </div>
+        </section>
+
+</main>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fa;
+    color: #263445;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 12px;
+    padding: 35px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+header {
+    background: #17365a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #d7e3f1;
+}
+
+.input-section {
+    margin-bottom: 30px;
+}
+
+.input-section label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.input-controls {
+    display: flex;
+    gap: 12px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    background: #2463a5;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #174b83;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#errorMessage {
+    color: #c62828;
+    margin-top: 12px;
+}
+
+h2 {
+    margin: 25px 0 15px;
+    color: #17365a;
+}
+
+#primeNumbers {
+    background: #eef3f9;
+    padding: 15px;
+    border-radius: 6px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    border: 1px solid #dce2e9;
+    padding: 12px;
+    white-space: nowrap;
+}
+
+th {
+    background: #e9f0f8;
+    color: #17365a;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+
+    .input-controls {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    th, td {
+        padding: 9px;
+    }
+}
+</style>
+
+<script src="script.js"></script>
+
+</body>
+</html>
